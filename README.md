@@ -1,16 +1,21 @@
-## Hi there 👋
+Yo! What's up? I'm Nik. I code sometimes.
 
-<!--
-**nkaounis/nkaounis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Why? 🤷‍♂️
+'Cause why not?
+Well, I might as well have somewhere to put some cool code.
+Mostly for the GitHub Site, though.
 
-Here are some ideas to get you started:
+## Are you a hacker?? 😳👨‍💻
+Just because I code? Not exactly. The one device I often hack is my own laptop (such an easy password, lol).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## I want to talk to you! 🥺
+No you don't.
+
+Oh? You do? Then you know where to find me.
+
+## Fun Facts 🎉
+* I am tall.
+* I look older than I am.
+* I like playing video games.
+* I like playing and creating music.
+* I occasionally do research on random things.
